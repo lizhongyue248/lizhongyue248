@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### 🚀 Recently
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2630](https://github.com/egoist/mygo/issues/2630#issuecomment-7454848677) in [egoist/mygo](https://github.com/egoist/mygo)
-2. ❗ Opened issue [#2080](https://github.com/egoist/mygo/issues/2080) in [egoist/mygo](https://github.com/egoist/mygo)
-3. ❗ Opened issue [#1964](https://github.com/egoist/mygo/issues/1964) in [egoist/mygo](https://github.com/egoist/mygo)
-4. ❗ Opened issue [#1906](https://github.com/egoist/mygo/issues/1906) in [egoist/mygo](https://github.com/egoist/mygo)
-5. ❗ Opened issue [#1752](https://github.com/egoist/mygo/issues/1752) in [egoist/mygo](https://github.com/egoist/mygo)
+1. ❗ Opened issue [#46](https://github.com/DevEloLin/chinese-indie-vibe-coding/issues/46) in [DevEloLin/chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)
+2. ❗ Opened issue [#504166](https://github.com/microsoft/winget-pkgs/issues/504166) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+3. ❗ Opened issue [#66](https://github.com/ka-pi-ba-la/awesome-ai-tools/issues/66) in [ka-pi-ba-la/awesome-ai-tools](https://github.com/ka-pi-ba-la/awesome-ai-tools)
+4. ❗ Opened issue [#1203](https://github.com/xx025/carrot/issues/1203) in [xx025/carrot](https://github.com/xx025/carrot)
+5. ❗ Opened issue [#5834](https://github.com/jaywcjlove/awesome-mac/issues/5834) in [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
 <!--END_SECTION:activity-->
