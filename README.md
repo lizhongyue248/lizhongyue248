@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### 🚀 Recently
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#3866](https://github.com/egoist/mygo/issues/3866) in [egoist/mygo](https://github.com/egoist/mygo)
-2. ❗ Opened issue [#46](https://github.com/DevEloLin/chinese-indie-vibe-coding/issues/46) in [DevEloLin/chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)
-3. ❗ Opened issue [#504166](https://github.com/microsoft/winget-pkgs/issues/504166) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
-4. ❗ Opened issue [#66](https://github.com/ka-pi-ba-la/awesome-ai-tools/issues/66) in [ka-pi-ba-la/awesome-ai-tools](https://github.com/ka-pi-ba-la/awesome-ai-tools)
-5. ❗ Opened issue [#1203](https://github.com/xx025/carrot/issues/1203) in [xx025/carrot](https://github.com/xx025/carrot)
+1. 💪 Opened PR [#3944](https://github.com/egoist/mygo/pull/3944) in [egoist/mygo](https://github.com/egoist/mygo)
+2. ❗ Opened issue [#3866](https://github.com/egoist/mygo/issues/3866) in [egoist/mygo](https://github.com/egoist/mygo)
+3. ❗ Opened issue [#46](https://github.com/DevEloLin/chinese-indie-vibe-coding/issues/46) in [DevEloLin/chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)
+4. ❗ Opened issue [#504166](https://github.com/microsoft/winget-pkgs/issues/504166) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+5. ❗ Opened issue [#66](https://github.com/ka-pi-ba-la/awesome-ai-tools/issues/66) in [ka-pi-ba-la/awesome-ai-tools](https://github.com/ka-pi-ba-la/awesome-ai-tools)
 <!--END_SECTION:activity-->
