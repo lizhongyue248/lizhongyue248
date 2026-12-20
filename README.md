@@ -30,9 +30,9 @@ Here are some ideas to get you started:
 ### 🚀 Recently
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3944](https://github.com/egoist/mygo/pull/3944#issuecomment-7829731332) in [egoist/mygo](https://github.com/egoist/mygo)
-2. 💪 Opened PR [#3944](https://github.com/egoist/mygo/pull/3944) in [egoist/mygo](https://github.com/egoist/mygo)
-3. ❗ Opened issue [#3866](https://github.com/egoist/mygo/issues/3866) in [egoist/mygo](https://github.com/egoist/mygo)
-4. ❗ Opened issue [#46](https://github.com/DevEloLin/chinese-indie-vibe-coding/issues/46) in [DevEloLin/chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)
-5. ❗ Opened issue [#504166](https://github.com/microsoft/winget-pkgs/issues/504166) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+1. 🎉 Merged PR [#3944](https://github.com/egoist/mygo/pull/3944) in [egoist/mygo](https://github.com/egoist/mygo)
+2. 🗣 Commented on [#3944](https://github.com/egoist/mygo/pull/3944#issuecomment-7887495384) in [egoist/mygo](https://github.com/egoist/mygo)
+3. 🗣 Commented on [#3944](https://github.com/egoist/mygo/pull/3944#issuecomment-7829731332) in [egoist/mygo](https://github.com/egoist/mygo)
+4. 💪 Opened PR [#3944](https://github.com/egoist/mygo/pull/3944) in [egoist/mygo](https://github.com/egoist/mygo)
+5. ❗ Opened issue [#3866](https://github.com/egoist/mygo/issues/3866) in [egoist/mygo](https://github.com/egoist/mygo)
 <!--END_SECTION:activity-->
